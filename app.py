@@ -14,7 +14,7 @@ st.set_page_config(
 # ---------------------------------------------------------
 # ⚠️ APNI OpenWeather API KEY YAHAN PASTE KARO (chat mein nahi!)
 # ---------------------------------------------------------
-API_KEY = "YOUR_API_KEY_HERE"
+API_KEY = "125a5b6d13c092a8b6616631f27c81ce"
 
 LATITUDE = 33.5651
 LONGITUDE = 73.0169
